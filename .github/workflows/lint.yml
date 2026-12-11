@@ -23,7 +23,7 @@ jobs:
 
     steps:
       - if: matrix.os == 'ubuntu-latest'
-        uses: openai/fence@3adf166ea8ce0825b368ec4344b084f4875458e2 # pin@v0.14.0
+        uses: openai/fence@6782d29c6b53c857e5a19ac0cc890169c4513bdf # pin@v0.15.0
 
       - name: checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # pin@v7.0.1
